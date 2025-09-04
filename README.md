@@ -14,7 +14,6 @@ Toggle between different weather tabs for a clean overview
 
 ✅ Search weather by city name
 ✅ Use current geolocation to fetch weather data
-✅ Real-time clock & date updates every minute
 ✅ Weather icons & descriptions mapped from Open-Meteo API codes
 ✅ Tab-based UI – Overview | Precipitation | Wind | Humidity
 ✅ Loading states & error handling
