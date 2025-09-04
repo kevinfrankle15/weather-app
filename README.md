@@ -1,3 +1,9 @@
+🌐 Live Demo
+
+The app is deployed and accessible here:
+👉 weather-app-six-cyan-84.vercel.app
+
+
 🌦️ WeatherApp
 
 A modern weather dashboard built with React.js that lets you:
